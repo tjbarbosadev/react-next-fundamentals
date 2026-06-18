@@ -4,8 +4,8 @@ import Header from "@/components/Header";
 
 export default function Fundamentals() {
   return (
-    <div className="flex flex-col min-h-screen">
-      <Header />
+    <div className="flex min-h-screen flex-col">
+      <Header title="My App" subtitle="Learn React fundamentals" />
       <Content />
       <Footer />
     </div>
