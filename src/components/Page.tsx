@@ -1,6 +1,7 @@
 import Content from "./Content";
 import Footer from "./Footer";
 import Header from "./Header";
+import LateralArea from "./LateralArea";
 import Menu from "./Menu";
 
 interface PageProps {
@@ -12,13 +13,9 @@ interface PageProps {
 export default function Page({ title, subtitle, children }: PageProps) {
   return (
     <div className="flex min-h-screen">
-      <Menu />
+      <LateralArea />
       <div className="flex flex-1 flex-col">
-        <Header
-          title={title}
-          subtitle={subtitle}
-          className="h-20 bg-linear-to-r from-blue-800 to-zinc-800"
-        />
+        <Header title={title} subtitle={subtitle} />
         <Content>{children}</Content>
         <Footer />
       </div>
