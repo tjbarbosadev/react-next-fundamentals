@@ -2,7 +2,6 @@ import Content from "./Content";
 import Footer from "./Footer";
 import Header from "./Header";
 import LateralArea from "./LateralArea";
-import Menu from "./Menu";
 
 interface PageProps {
   title: string;

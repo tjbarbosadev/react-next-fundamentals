@@ -3,5 +3,5 @@ interface ContentProps {
 }
 
 export default function Content({ children }: ContentProps) {
-  return <main className="flex-1 p-4">{children}</main>;
+  return <main className="flex flex-1 p-4">{children}</main>;
 }

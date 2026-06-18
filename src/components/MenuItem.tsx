@@ -1,4 +1,3 @@
-import { Icon123 } from "@tabler/icons-react";
 import Link from "next/link";
 
 interface MenuItemProps {
